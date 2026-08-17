@@ -1,0 +1,15 @@
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Infrastructure\bin\Debug\net10.0\MyRecipeBook.Infrastructure.deps.json
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Infrastructure\bin\Debug\net10.0\MyRecipeBook.Infrastructure.dll
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Infrastructure\bin\Debug\net10.0\MyRecipeBook.Infrastructure.pdb
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Infrastructure\bin\Debug\net10.0\MyRecipeBook.Domain.dll
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Infrastructure\bin\Debug\net10.0\MyRecipeBook.Domain.pdb
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Infrastructure\obj\Debug\net10.0\MyRecipeBook.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Infrastructure\obj\Debug\net10.0\MyRecipeBook.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Infrastructure\obj\Debug\net10.0\MyRecipeBook.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Infrastructure\obj\Debug\net10.0\MyRecipeBook.Infrastructure.AssemblyInfo.cs
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Infrastructure\obj\Debug\net10.0\MyRecipeBook.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Infrastructure\obj\Debug\net10.0\MyRecipe.FE1A0FF2.Up2Date
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Infrastructure\obj\Debug\net10.0\MyRecipeBook.Infrastructure.dll
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Infrastructure\obj\Debug\net10.0\refint\MyRecipeBook.Infrastructure.dll
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Infrastructure\obj\Debug\net10.0\MyRecipeBook.Infrastructure.pdb
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Infrastructure\obj\Debug\net10.0\ref\MyRecipeBook.Infrastructure.dll

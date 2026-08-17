@@ -1,0 +1,11 @@
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Domain\bin\Debug\net10.0\MyRecipeBook.Domain.deps.json
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Domain\bin\Debug\net10.0\MyRecipeBook.Domain.dll
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Domain\bin\Debug\net10.0\MyRecipeBook.Domain.pdb
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Domain\obj\Debug\net10.0\MyRecipeBook.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Domain\obj\Debug\net10.0\MyRecipeBook.Domain.AssemblyInfoInputs.cache
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Domain\obj\Debug\net10.0\MyRecipeBook.Domain.AssemblyInfo.cs
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Domain\obj\Debug\net10.0\MyRecipeBook.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Domain\obj\Debug\net10.0\MyRecipeBook.Domain.dll
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Domain\obj\Debug\net10.0\refint\MyRecipeBook.Domain.dll
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Domain\obj\Debug\net10.0\MyRecipeBook.Domain.pdb
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Backend\MyRecipeBook.Domain\obj\Debug\net10.0\ref\MyRecipeBook.Domain.dll

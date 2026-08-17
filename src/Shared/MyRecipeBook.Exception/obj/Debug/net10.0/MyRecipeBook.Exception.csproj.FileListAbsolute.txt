@@ -1,0 +1,11 @@
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Shared\MyRecipeBook.Exception\bin\Debug\net10.0\MyRecipeBook.Exception.deps.json
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Shared\MyRecipeBook.Exception\bin\Debug\net10.0\MyRecipeBook.Exception.dll
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Shared\MyRecipeBook.Exception\bin\Debug\net10.0\MyRecipeBook.Exception.pdb
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Shared\MyRecipeBook.Exception\obj\Debug\net10.0\MyRecipeBook.Exception.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Shared\MyRecipeBook.Exception\obj\Debug\net10.0\MyRecipeBook.Exception.AssemblyInfoInputs.cache
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Shared\MyRecipeBook.Exception\obj\Debug\net10.0\MyRecipeBook.Exception.AssemblyInfo.cs
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Shared\MyRecipeBook.Exception\obj\Debug\net10.0\MyRecipeBook.Exception.csproj.CoreCompileInputs.cache
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Shared\MyRecipeBook.Exception\obj\Debug\net10.0\MyRecipeBook.Exception.dll
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Shared\MyRecipeBook.Exception\obj\Debug\net10.0\refint\MyRecipeBook.Exception.dll
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Shared\MyRecipeBook.Exception\obj\Debug\net10.0\MyRecipeBook.Exception.pdb
+C:\Users\Simon\Documents\Projeto\C#\MyRecipeBook\src\Shared\MyRecipeBook.Exception\obj\Debug\net10.0\ref\MyRecipeBook.Exception.dll
